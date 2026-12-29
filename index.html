@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Urvishkumar Badreshiya: food forecasting, ordering and replenishment, told through one loop: forecast, correct, check, protect.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2326441e'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='24' text-anchor='middle' fill='white'%3EUB%3C/text%3E%3C/svg%3E">
+<title>Urvishkumar Badreshiya Full Shelf</title>
+<meta name="claude:search" content="A personal portfolio page for a food replenishment planning role. It follows one loop of forecasting, correcting orders, checking stock and protecting the shelf, with a tappable shop shelf, a before-and-after chart of 38 bakery products and a small ordering calculator with sample data. Deep green, lime and white, with shelf-edge price tickets.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--g:#26441e;--gd:#182d13;--lime:#c1d17a;--pale:#eef3d8;--mist:#f6f8ee;--ink:#222;--mute:#5c6156;--line:#d9dfc6;--red:#b3261e;--head:"Outfit",system-ui,sans-serif;--e:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Figtree",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2.7rem,6.4vw,4.9rem);line-height:1}h2{font-size:clamp(1.9rem,4vw,3.1rem)}h3{font-size:1.25rem;letter-spacing:-.01em}
+p,ul,ol,figure,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:4px}
+.w{max-width:1180px;margin:auto;padding-inline:max(16px,4vw)}
+.sec{padding-block:clamp(64px,8vw,116px)}.dark{background:var(--g);color:#fff}.pale{background:var(--mist)}
+.eb{font-weight:600;color:var(--g);margin-bottom:14px}.dark .eb,.hero .eb{color:var(--lime)}
+.lede{font-size:1.16rem;max-width:60ch;margin-top:20px;color:var(--mute)}.dark .lede,.hero .lede{color:#dfe8cf}
+.small{font-size:.9rem;color:var(--mute);margin-top:16px;max-width:75ch}.dark .small{color:#c9d6b6}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:60px}
+header b{font:600 1.08rem var(--head);white-space:nowrap}nav.top{display:flex;gap:22px;font-size:.95rem}
+nav.top a{text-decoration:none;padding-block:12px;border-bottom:2px solid transparent;transition:border-color .2s}nav.top a:hover{border-color:var(--g)}
+#pin{font-size:.88rem;color:var(--g);font-weight:600;white-space:nowrap}
+#prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--lime);transform:scaleX(0);transform-origin:left}
+/* hero */
+.hero{background:var(--g);color:#fff;overflow:hidden;position:relative}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(44px,6vw,84px)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.contact a{padding:12px 20px;border-radius:99px;border:1.5px solid #ffffff66;text-decoration:none;font-weight:600;font-size:.96rem;transition:transform .16s var(--e),background .2s,color .2s}
+.contact a:first-child{background:var(--lime);border-color:var(--lime);color:var(--gd)}.contact a:hover{transform:translateY(-2px);background:#fff;color:var(--gd)}.contact a:active{transform:scale(.97)}
+.shop{background:linear-gradient(180deg,#fdfdf6,#e9efcf);border-radius:18px;padding:18px 18px 14px;color:var(--ink);box-shadow:0 30px 60px -28px #0009}
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:end;gap:4px;padding:12px 8px 0;border-bottom:12px solid var(--g);border-radius:0 0 4px 4px;box-shadow:0 7px 9px -6px #0006}
+.shelf button{appearance:none;border:0;background:none;font-size:clamp(1.75rem,4.3vw,3rem);line-height:1.12;padding:4px 0;cursor:pointer;min-height:52px;transition:transform .2s var(--e);filter:drop-shadow(0 4px 3px #0003)}
+.shelf button:hover{transform:translateY(-5px) rotate(-4deg)}.shelf button.gone{visibility:hidden}
+.tick{display:flex;gap:8px;margin:-7px 8px 12px;position:relative;z-index:1}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);border-top:5px solid var(--lime);border-radius:3px;padding:3px 10px 4px;font:600 .84rem var(--head);box-shadow:0 3px 7px -3px #0005}
+.till{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:.94rem;color:var(--g);padding:4px 8px 0}
+/* tickets */
+.tix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:42px}
+.tix li{background:#fff;border:1px solid var(--line);border-top:9px solid var(--lime);border-radius:5px;padding:20px 20px 22px;transition:transform .3s var(--e),box-shadow .3s}
+.tix li:hover{transform:translateY(-5px) rotate(-.7deg);box-shadow:0 18px 30px -20px #26441e99}
+.tix b{display:block;font:600 clamp(1.9rem,3.4vw,2.7rem)/1.1 var(--head);color:var(--g);letter-spacing:-.03em}.tix span{color:var(--mute);display:block;margin-top:6px;line-height:1.45}
+.read{margin-top:38px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--pale);border-radius:14px;padding:24px 28px}.read i{font-style:normal;font-size:2.4rem}.read p{max-width:78ch}
+/* loop bar */
+.loop{position:sticky;top:60px;z-index:20;background:var(--gd);color:#fff}
+.loop ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.loop a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;text-decoration:none;font:600 1rem var(--head);color:#c9d6b6;position:relative;transition:color .25s,background .25s}
+.loop a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--e)}
+.loop a.on{color:#fff;background:#ffffff12}.loop a.on::after,.loop a.was::after{transform:none}.loop a:hover{color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:center}
+.two p+p{margin-top:16px}.two h2+p{margin-top:22px}
+.learn{margin-top:24px;padding:16px 20px;background:var(--pale);border-radius:12px;font-weight:500}.dark .learn{background:#ffffff14}
+/* week shape */
+.wk{display:grid;gap:26px}.wk h3{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;height:150px;align-items:end;border-bottom:3px solid var(--g)}
+.days i{display:block;height:var(--h);background:var(--lime);border-radius:6px 6px 0 0;transform-origin:50% 100%;transition:background .2s}.days i.top,.days i:hover{background:var(--g)}
+.dl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;font-size:.86rem;text-align:center;color:var(--mute);margin-top:6px}
+/* plan chart */
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
+.sum div{border-top:3px solid var(--lime);padding-top:14px}.sum b{display:block;font:600 clamp(2rem,5vw,3.6rem)/1 var(--head);letter-spacing:-.03em}.sum span{color:#dfe8cf;display:block;margin-top:8px}
+.tg{display:inline-flex;margin-top:36px;background:#ffffff1c;border-radius:99px;padding:4px}.tg button{border:0;background:none;color:#fff;font:600 1rem var(--head);padding:11px 20px;border-radius:99px;cursor:pointer;min-height:44px;transition:background .25s,color .25s}.tg button[aria-pressed=true]{background:var(--lime);color:var(--gd)}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px clamp(24px,4vw,56px);margin-top:26px}.pl h3{margin-bottom:14px}
+.pl li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 54px;gap:12px;align-items:center;padding:5px 0;border-bottom:1px solid #ffffff1c;font-size:.94rem;line-height:1.3}
+.pl i{height:12px;border-radius:3px;position:relative;background:#ffffff14}.pl i::before,.pl i::after{content:"";position:absolute;inset:0 auto 0 0;border-radius:3px}.pl i::before{width:var(--b);background:#ffffff40}.pl i::after{width:var(--b);background:var(--lime);transform-origin:left;transform:scaleX(calc(var(--k,1)));transition:width .8s var(--e)}
+.pl.after i::after{width:var(--a)}.pl b{font:600 1rem var(--head);text-align:right}.pl s{opacity:.62;font-weight:500;font-size:.88rem}
+/* gap */
+.gapv{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 24px 44px -34px #26441e}
+.gapv li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}.gapv li:last-child{border:0;padding-bottom:0}.gapv li:first-child{padding-top:0}
+.gapv i{font-style:normal;font-size:1.7rem}.gapv b{font:600 1.35rem var(--head);color:var(--g);display:block}
+/* patties */
+.tl{position:relative;margin-top:48px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:25px;height:4px;background:#ffffff2e;border-radius:4px}#road{position:absolute;left:0;right:0;top:25px;height:4px;background:var(--lime);border-radius:4px;transform-origin:left}
+.tl li{position:relative}.tl li>i{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--lime);font-style:normal;font-size:1.55rem;border:4px solid var(--g);margin-bottom:16px;position:relative;transition:transform .3s var(--e)}.tl li:hover>i{transform:scale(1.14) rotate(-8deg)}
+.tl b{font:600 1.4rem var(--head);color:var(--lime);display:block}.tl p{margin-top:6px;line-height:1.5}
+/* tool */
+.tool{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 34px 60px -44px #26441e}
+.ctl{display:grid;grid-template-columns:1.3fr 1fr 1.1fr 1.2fr;gap:18px;padding:24px;background:var(--pale)}
+.ctl label{display:grid;gap:7px;font-weight:600;font-size:.95rem}.ctl select,.ctl input{font:500 1rem "Figtree",sans-serif;color:var(--ink);width:100%;min-height:46px;border:1.5px solid #aebb84;border-radius:9px;background:#fff;padding:8px 12px}.ctl input{padding:0;border:0;background:none;accent-color:var(--g)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cmp>div{padding:26px 24px}.cmp>div+div{background:var(--g);color:#fff}
+.cmp h3{display:flex;gap:9px}.big{font:600 clamp(2.4rem,6vw,3.9rem)/1 var(--head);margin:16px 0 4px;letter-spacing:-.03em}
+.cmp dl{display:grid;gap:10px;margin-top:20px}.cmp dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.cmp dd{font:600 1.05rem var(--head)}
+.m{grid-column:1/-1;height:9px;background:#0000001a;border-radius:9px;overflow:hidden}.m i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:var(--red);transition:transform .5s var(--e)}.cmp>div+div .m{background:#ffffff26}.cmp>div+div .m i{background:var(--lime)}
+.why{padding:22px 24px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;font-size:1.05rem}.why i{font-style:normal;font-size:1.6rem}
+/* brief */
+.br{margin-top:40px;border-top:3px solid var(--g)}.br li{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1.6fr);gap:20px;padding:22px 8px;border-bottom:1px solid var(--line);align-items:start;transition:background .25s,transform .3s var(--e)}.br li:hover{background:var(--pale);transform:translateX(6px)}
+.br i{font-style:normal;font-size:1.7rem;line-height:1.2}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.cards li{background:#ffffff12;border:1px solid #ffffff24;border-radius:14px;padding:24px;transition:transform .3s var(--e),background .3s,color .3s}.cards li:hover{transform:translateY(-6px);background:var(--lime);color:var(--gd)}
+.cards i{font-style:normal;font-size:2.1rem;display:inline-block;transition:transform .35s var(--e)}.cards li:hover i{transform:scale(1.2) rotate(-8deg)}.cards h3{margin:12px 0 8px}
+.pn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}.pn li{border-radius:14px;background:var(--pale);padding:26px;transition:transform .3s var(--e)}.pn li:hover{transform:translateY(-5px)}.pn b{color:var(--g);font:600 1rem var(--head)}.pn h3{margin:8px 0 12px;font-size:1.5rem}
+#pb{height:12px;border-radius:12px;background:var(--line);margin-top:36px;overflow:hidden}#pb i{display:block;height:100%;background:linear-gradient(90deg,var(--g),var(--lime));transform-origin:left}
+details{border-bottom:1px solid var(--line);padding:6px 0}summary{cursor:pointer;font:600 1.2rem var(--head);padding:16px 40px 16px 0;list-style:none;position:relative;transition:color .2s}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:6px;top:11px;font-size:1.7rem;color:var(--g);transition:transform .3s var(--e)}details[open] summary::after{transform:rotate(45deg)}summary:hover{color:var(--g)}details p{padding:0 0 20px;max-width:72ch}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px)}
+footer{background:var(--gd);color:#fff;padding-block:clamp(56px,7vw,96px)}footer h2{max-width:20ch}footer .src{font-size:.9rem;color:#c9d6b6;margin-top:38px;max-width:90ch}
+@media(min-width:901px){.pl>div:last-child{position:sticky;top:136px;align-self:start}}
+@media(max-width:900px){.hero .w,.two,.faq{grid-template-columns:minmax(0,1fr)}.tix,.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}.cards,.pn{grid-template-columns:repeat(2,minmax(0,1fr))}nav.top{display:none}.pl{grid-template-columns:minmax(0,1fr)}.pl h3{margin-top:18px}
+.tl{grid-template-columns:minmax(0,1fr);gap:26px}.tl::before,#road{left:25px;right:auto;top:0;bottom:0;width:4px;height:auto;transform-origin:top}.tl li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 18px}.tl li>i{grid-row:1/3;margin:0}}
+@media(max-width:600px){body{font-size:16px}.cards,.pn,.ctl,.cmp{grid-template-columns:minmax(0,1fr)}.tix{gap:12px}.tix li{padding:16px}.br li{grid-template-columns:36px minmax(0,1fr);gap:8px 12px}.br p{grid-column:2}.loop a{font-size:.88rem;gap:5px}.sum{gap:12px}.sum span{font-size:.9rem}.pl li{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr) 50px;font-size:.9rem}.read{grid-template-columns:minmax(0,1fr);padding:20px}#pin{font-size:.8rem}header b{font-size:1rem}.contact a{width:100%;text-align:center}.shop{padding:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<style>html{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<header><div class="w"><b>Urvishkumar Badreshiya</b><nav class="top" aria-label="Sections"><a href="#forecast">The loop</a><a href="#desk">Order desk</a><a href="#brief">Your brief</a><a href="#plan">First 90 days</a></nav><span id="pin" aria-hidden="true">🛒 Welcome</span></div><span id="prog"></span></header>
+<main>
+<section class="hero" data-pin="🛒 Welcome"><div class="w">
+<div><p class="eb">📍 Allocation Analyst / Replenishment Planner · M&amp;S Food · Dubai</p>
+<h1>Full shelves. Less in the bin.</h1>
+<p class="lede">For more than three years I decided how much food a shop should order, then found out the next day whether I was right. This page shows how I got better at it, and how I would do it for M&amp;S Food.</p>
+<div class="contact"><a href="mailto:urvish.mb@gmail.com">✉️ urvish.mb@gmail.com</a><a href="tel:+919998828555">📞 +91 99988 28555</a><a href="https://www.linkedin.com/in/urvishkumar-badreshiya" target="_blank" rel="noopener">🔗 LinkedIn profile</a></div></div>
+<div class="shop" role="group" aria-label="A small shop shelf. Tap a product to sell it.">
+<div class="shelf"><button aria-label="Sell a salad">🥗</button><button aria-label="Sell a salad">🥗</button><button aria-label="Sell a sandwich">🥪</button><button aria-label="Sell a sandwich">🥪</button><button aria-label="Sell strawberries">🍓</button><button aria-label="Sell strawberries">🍓</button></div><div class="tick"><span class="tag">🥬 Chilled · days</span></div>
+<div class="shelf"><button aria-label="Sell an ice cream">🍨</button><button aria-label="Sell an ice cream">🍨</button><button aria-label="Sell a pizza">🍕</button><button aria-label="Sell a pizza">🍕</button><button aria-label="Sell a croissant">🥐</button><button aria-label="Sell a croissant">🥐</button></div><div class="tick"><span class="tag">🧊 Frozen · months</span></div>
+<div class="shelf"><button aria-label="Sell biscuits">🍪</button><button aria-label="Sell biscuits">🍪</button><button aria-label="Sell a jar">🫙</button><button aria-label="Sell a jar">🫙</button><button aria-label="Sell tea">🫖</button><button aria-label="Sell tea">🫖</button></div><div class="tick"><span class="tag">📦 Ambient · months</span></div>
+<p class="till"><span id="say" aria-live="polite">👆 Tap a product to sell it</span><span id="sold">0 sold</span></p></div>
+</div></section>
+
+<section class="sec" data-pin="🏬 Your moment"><div class="w"><p class="eb">🏬 Your moment</p>
+<h2>The choice at Dubai Festival City Mall just doubled</h2>
+<p class="lede">The new M&amp;S Foodhall covers 15,327 sq ft. More choice means more ways to run out, and more ways to throw food away.</p>
+<ul class="tix"><li><b data-n="4000">4,000</b><span>🛍️ products, twice the earlier choice</span></li><li><b>75 → 300+</b><span>🥬 fruit and vegetable lines</span></li><li><b data-n="500">500</b><span>🤝 locally sourced products</span></li><li><b>40+</b><span>🌱 fruit and vegetable lines grown in the UAE</span></li></ul>
+<div class="read"><i>🔎</i><p><b>My read:</b> most of those new fruit and vegetable lines keep for days, and a new line has little sales history to plan from. In the first weeks, someone has to watch what sells, correct the order and teach the system what it learned.</p></div></div></section>
+
+<nav class="loop" aria-label="The four steps"><ol class="w" style="padding-inline:0"><li><a href="#forecast">🔮 Forecast</a></li><li><a href="#correct">✂️ Correct</a></li><li><a href="#check">🔍 Check</a></li><li><a href="#protect">🚚 Protect</a></li></ol></nav>
+
+<section class="sec pale" id="forecast" data-pin="🔮 Forecast"><div class="w two"><div><p class="eb">🔮 Step one: forecast</p><h2>Every store has its own week</h2>
+<p>At Greggs in Birmingham, weekdays were busy and weekends were quiet. At Shake Shack, in the same city, Saturday was the biggest day of the week.</p>
+<p>One calendar, two opposite answers. At Shake Shack I set the sales forecast for every day and every week, and the prep, stock and staffing followed from it.</p>
+<p class="learn">💡 What I took from it: start with the store’s own sales by day. An average across stores, or across the week, hides the days that matter.</p></div>
+<figure class="wk"><div><h3>🥐 Greggs</h3><div class="days" role="img" aria-label="Greggs: Monday to Friday close to the top, Saturday and Sunday at about half"><i style="--h:97%"></i><i style="--h:93%"></i><i class="top" style="--h:100%"></i><i style="--h:98%"></i><i style="--h:97%"></i><i style="--h:46%"></i><i style="--h:48%"></i></div><div class="dl" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+<div><h3>🍔 Shake Shack</h3><div class="days" role="img" aria-label="Shake Shack: Saturday highest, Friday next, other days at a little over half"><i style="--h:55%"></i><i style="--h:51%"></i><i style="--h:55%"></i><i style="--h:58%"></i><i style="--h:69%"></i><i class="top" style="--h:100%"></i><i style="--h:54%"></i></div><div class="dl" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+<figcaption class="small" style="margin:0">Shape of the week, with the busiest day at full height. Greggs: one week in August 2022. Shake Shack: average of 18 weeks in 2025.</figcaption></figure></div></section>
+
+<section class="sec dark" id="correct" data-pin="✂️ Correct"><div class="w"><p class="eb">✂️ Step two: correct the number</p><h2>The system said 254 a day. The shop needed 165.</h2>
+<p class="lede">Greggs had a production system that suggested how many of each product to make. It suggested more than my shop sold, and the extra went to waste. So I reset the plan, product by product.</p>
+<div class="sum"><div><b>38</b><span>🥪 products reviewed, every one of them cut</span></div><div><b><s style="opacity:.55;font-weight:500">18</s> 12</b><span>🥖 ham and cheese baguettes, the biggest line</span></div><div><b>2 left</b><span>🔥 the signal to bake the next small batch</span></div></div>
+<p class="lede">The rule that made it safe: four of each bestseller went out first, so the display looked full early. After 12:00 we made more of whatever was selling. The team was trained on each change and kept to it.</p>
+<div class="tg" role="group" aria-label="Show the plan"><button id="bB" aria-pressed="false">📋 System plan: 254</button><button id="bA" aria-pressed="true">✅ My plan: 165</button></div>
+<div class="pl after" id="pl"><div><h3>🥪 Sandwiches and salads</h3><ul>
+<li><span>Ham and cheese baguette</span><i style="--b:100.0%;--a:66.7%"></i><b><s>18</s> 12</b></li>
+<li><span>Tuna crunch baguette</span><i style="--b:66.7%;--a:55.6%"></i><b><s>12</s> 10</b></li>
+<li><span>Roast chicken mayonnaise baguette</span><i style="--b:55.6%;--a:44.4%"></i><b><s>10</s> 8</b></li>
+<li><span>Roast chicken and bacon club baguette</span><i style="--b:55.6%;--a:44.4%"></i><b><s>10</s> 8</b></li>
+<li><span>Chargrill chicken oval bite</span><i style="--b:55.6%;--a:33.3%"></i><b><s>10</s> 6</b></li>
+<li><span>Mexican chicken oval bite</span><i style="--b:55.6%;--a:33.3%"></i><b><s>10</s> 6</b></li>
+<li><span>Honey roast ham salad baguette</span><i style="--b:44.4%;--a:33.3%"></i><b><s>8</s> 6</b></li>
+<li><span>Tandoori chicken baguette</span><i style="--b:44.4%;--a:33.3%"></i><b><s>8</s> 6</b></li>
+<li><span>Ham and mature cheddar toastie</span><i style="--b:44.4%;--a:33.3%"></i><b><s>8</s> 6</b></li>
+<li><span>Mature cheddar salad baguette</span><i style="--b:44.4%;--a:22.2%"></i><b><s>8</s> 4</b></li>
+<li><span>Mexican chicken baguette</span><i style="--b:44.4%;--a:22.2%"></i><b><s>8</s> 4</b></li>
+<li><span>Honey roast ham and egg salad roll</span><i style="--b:44.4%;--a:22.2%"></i><b><s>8</s> 4</b></li>
+<li><span>Roast chicken salad roll</span><i style="--b:44.4%;--a:22.2%"></i><b><s>8</s> 4</b></li>
+<li><span>Tuna mayonnaise roll</span><i style="--b:44.4%;--a:22.2%"></i><b><s>8</s> 4</b></li>
+<li><span>Roast chicken and stuffing baguette</span><i style="--b:33.3%;--a:22.2%"></i><b><s>6</s> 4</b></li>
+<li><span>Hot southern fried chicken baguette</span><i style="--b:33.3%;--a:22.2%"></i><b><s>6</s> 4</b></li>
+<li><span>Smoky Cajun rice with BBQ chicken</span><i style="--b:33.3%;--a:16.7%"></i><b><s>6</s> 3</b></li>
+<li><span>Sweet potato bhaji</span><i style="--b:33.3%;--a:16.7%"></i><b><s>6</s> 3</b></li>
+<li><span>Chicken and bacon pasta</span><i style="--b:22.2%;--a:16.7%"></i><b><s>4</s> 3</b></li>
+<li><span>Feta and tomato pasta</span><i style="--b:22.2%;--a:16.7%"></i><b><s>4</s> 3</b></li>
+<li><span>Tuna crunch pasta</span><i style="--b:22.2%;--a:16.7%"></i><b><s>4</s> 3</b></li>
+<li><span>Mexican chicken wrap</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Tuna mayonnaise and cucumber sandwich</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Free range egg mayo sandwich</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Vegan southern fried chicken-free baguette</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+</ul></div><div><h3>🥐 Savouries</h3><ul>
+<li><span>Sausage roll</span><i style="--b:77.8%;--a:55.6%"></i><b><s>14</s> 10</b></li>
+<li><span>Steak bake</span><i style="--b:27.8%;--a:22.2%"></i><b><s>5</s> 4</b></li>
+<li><span>Sausage, bean and cheese melt</span><i style="--b:27.8%;--a:22.2%"></i><b><s>5</s> 4</b></li>
+<li><span>Cheese and onion bake</span><i style="--b:27.8%;--a:22.2%"></i><b><s>5</s> 4</b></li>
+<li><span>Chicken bake</span><i style="--b:27.8%;--a:22.2%"></i><b><s>5</s> 4</b></li>
+<li><span>All butter croissant</span><i style="--b:27.8%;--a:16.7%"></i><b><s>5</s> 3</b></li>
+<li><span>Pain au chocolat</span><i style="--b:27.8%;--a:16.7%"></i><b><s>5</s> 3</b></li>
+<li><span>Margherita pizza</span><i style="--b:22.2%;--a:16.7%"></i><b><s>4</s> 3</b></li>
+<li><span>Pepperoni pizza</span><i style="--b:22.2%;--a:16.7%"></i><b><s>4</s> 3</b></li>
+<li><span>Vegan sausage roll</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Vegan festive bake</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Corned beef bake</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+<li><span>Bacon and cheese wrap</span><i style="--b:22.2%;--a:11.1%"></i><b><s>4</s> 2</b></li>
+</ul><p class="learn">💡 What I took from it: a suggested order is a good first draft. The person who watches the shelf has to finish it, and should be able to say why each number moved.</p><p class="small">Daily starting quantities before and after, from my MBA project on this shop. More was made after 12:00 when sales called for it.</p></div></div></div></section>
+
+<section class="sec" id="check" data-pin="🔍 Check"><div class="w two"><div><p class="eb">🔍 Step three: check what was left</p><h2>Is the stock wrong, or is the data wrong?</h2>
+<p>One stock report at Shake Shack came back about £4,000 short. Chicken, beef, buns and fries were all short at once.</p>
+<p>I put it beside the previous count, product by product. The stock system had been down that time, so the same products had shown too much. Now they were swinging back.</p>
+<p class="learn">💡 What I took from it: fix the data first, then chase the one product that is truly off. Correcting an order from a bad stock figure only moves the mistake to next week.</p></div>
+<ul class="gapv"><li><i>📉</i><div><b>About £4,000 short</b>What the report said</div></li><li><i>🔁</i><div><b>Two counts, side by side</b>The five products behind the swing, compared across both periods</div></li><li><i>✅</i><div><b>Under £40 left</b>The real gap on those five products once both counts were joined</div></li><li><i>🍗</i><div><b>One product to chase</b>Chicken bites were still off after both counts were joined, so I took that one on myself</div></li></ul></div></section>
+
+<section class="sec dark" id="protect" data-pin="🚚 Protect"><div class="w"><p class="eb">🚚 Step four: protect the shelf</p><h2>The day a burger restaurant nearly ran out of beef</h2>
+<p class="lede">Shake Shack Birmingham, after a big trading day. The next delivery had come up short.</p>
+<ol class="tl"><span id="road"></span><li><i>🔮</i><b>11:00</b><p>I ran the numbers at opening. Beef patties would be gone by about 18:00 and buns by about 19:00.</p></li><li><i>📞</i><b>First calls</b><p>I called friends at other stores. They sent buns, but nobody could deliver beef.</p></li><li><i>🚗</i><b>On the road</b><p>I brought another manager in early to cover, then drove about 90 minutes each way to collect patties.</p></li><li><i>⏱️</i><b>Before 18:00</b><p>I was back with only 15 patties left in the store.</p></li><li><i>🌙</i><b>22:00</b><p>We traded normally until the 22:00 close.</p></li></ol>
+<p class="learn" style="margin-top:44px;max-width:80ch">💡 What I took from it: a shortage seen at 11:00 is a phone call. The same shortage seen at 18:00 is an empty shelf. I check cover at the start of the day.</p></div></section>
+
+<section class="sec pale" id="desk" data-pin="🧮 Order desk"><div class="w"><p class="eb">🧮 The four steps as a working tool</p><h2>Try the order desk</h2>
+<p class="lede">Pick a product and a day. The left side uses a flat weekly average. The right side adds the day, the occasion and the dates on the stock you already hold. I build small tools like this with AI.</p>
+<div class="tool"><div class="ctl"><label for="p">🛒 Product<select id="p"><option value="0">🥗 Chilled salad</option><option value="1">🍓 Strawberries</option><option value="2">🥪 Sandwich</option><option value="3">🥐 Frozen croissants</option><option value="4">🍪 Biscuits</option></select></label>
+<label for="d">📅 First day on sale<select id="d"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4" selected>Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select></label>
+<label for="o">🎉 Occasion<select id="o"><option value="1">Normal week</option><option value="1.35">Promotion</option><option value="1.6">Festive peak</option><option value="0.75">Quiet spell</option></select></label>
+<label for="s"><span>📦 Stock on hand: <output id="sv">20</output></span><input type="range" id="s" min="0" max="120" value="20" step="1"></label></div>
+<div class="cmp"><div><h3>📋 Flat average</h3><p class="big" id="q0">0 cases</p><p id="u0"></p><dl><div><dt>Sales missed</dt><dd id="m0">0</dd><span class="m"><i id="bm0"></i></span></div><div><dt>Likely waste</dt><dd id="w0">0</dd><span class="m"><i id="bw0"></i></span></div></dl></div>
+<div><h3>✅ My order</h3><p class="big" id="q1">0 cases</p><p id="u1"></p><dl><div><dt>Sales missed</dt><dd id="m1">0</dd><span class="m"><i id="bm1"></i></span></div><div><dt>Likely waste</dt><dd id="w1">0</dd><span class="m"><i id="bw1"></i></span></div></dl></div></div>
+<p class="why"><i>💬</i><span id="why" aria-live="polite"></span></p></div>
+<p class="small">All products, sales and dates here are samples. The left side is a plain average, and doesn’t represent any real planning system. Demand follows the forecast exactly, so use it to see the reasoning, and not as proof of a result.</p></div></section>
+
+<section class="sec" id="brief" data-pin="📌 Your brief"><div class="w"><p class="eb">📌 Your brief, my evidence</p><h2>What you asked for, and where I have done it</h2>
+<ul class="br"><li><i>⚖️</i><h3>Balance availability, shelf life and waste</h3><p>The Greggs plan: bestsellers out first, small batches after that, and a daily check of dates on ingredients.</p></li>
+<li><i>🖥️</i><h3>Question system-generated orders</h3><p>I watched the sales pattern and changed the suggested quantities in the system myself.</p></li>
+<li><i>📦</i><h3>Keep stock cover on target</h3><p>Regular full counts, a written reason for every unusual figure, and each delivery matched to its order.</p></li>
+<li><i>🎉</i><h3>Land launches cleanly</h3><p>Two store openings, plus limited-time menu launches where I planned the stock, trained the team and briefed them on the day.</p></li>
+<li><i>🚚</i><h3>Spot supply risk early</h3><p>Shortages chased with suppliers and sister stores while there was still time to fix them.</p></li>
+<li><i>📊</i><h3>Work the numbers</h3><p>Advanced Excel and Power BI for sales patterns, forecasts and weekly reports. Python (pandas, NumPy) for my own analysis projects.</p></li>
+<li><i>🧑‍🏫</i><h3>Coach colleagues</h3><p>I trained and signed off the people who train new starters, and explained the reason behind each change.</p></li></ul></div></section>
+
+<section class="sec dark" data-pin="🧺 Daily habits"><div class="w"><p class="eb">🧺 Daily habits</p><h2>Small routines that keep a shelf healthy</h2>
+<ul class="cards"><li><i>⏰</i><h3>Order before the cut-off</h3><p>At Greggs, orders went in before 10:00. Monday’s order arrived on Wednesday, so I was always planning two days ahead.</p></li><li><i>📅</i><h3>Read the dates daily</h3><p>Stock close to its date gets used first. Expired stock on a delivery is thrown out and the credit claimed.</p></li><li><i>🧾</i><h3>Match every delivery</h3><p>What was ordered, what arrived and what was invoiced should agree. I chase the difference.</p></li><li><i>🏷️</i><h3>Fast movers closest</h3><p>I laid out storerooms, chillers and freezers so the busiest products were easiest to reach, oldest first.</p></li><li><i>🔥</i><h3>Smaller batches, more often</h3><p>Food stays fresher, and a wrong guess costs less.</p></li><li><i>🥡</i><h3>Plan the last hour</h3><p>I forecast what would be left at closing and sold it through Too Good To Go bags.</p></li></ul></div></section>
+
+<section class="sec" id="plan" data-pin="📆 First 90 days"><div class="w"><p class="eb">📆 First 90 days</p><h2>Learn your system, then make it sharper</h2>
+<p class="lede">The problem to solve: new lines arrive faster than their sales history does. My plan is to shorten the time between a wrong order and a corrected setting.</p>
+<div id="pb"><i></i></div>
+<ol class="pn"><li><b>🌱 Days 1 to 30</b><h3>Learn</h3><p>Learn how RELEX is set up for my categories. Visit the stores and the distribution centre. Ask why each setting was chosen before I touch it.</p></li><li><b>✂️ Days 31 to 60</b><h3>Correct</h3><p>List the products that run out or get marked down most. Find the cause of each: forecast, stock figure, delivery or shelf. Fix a few and measure them.</p></li><li><b>🚀 Days 61 to 90</b><h3>Get ahead</h3><p>Build a launch checklist from what the first Foodhall taught us. Plan the next peak, product by product, with a clean exit date for each line.</p></li></ol></div></section>
+
+<section class="sec pale" data-pin="💬 Questions"><div class="w faq"><div><p class="eb">💬 Questions</p><h2>What you may want to ask</h2></div><div>
+<details open><summary>🥬 Why M&amp;S Food at Al-Futtaim?</summary><p>You are growing a fresh range quickly, and fresh food is where ordering matters most. Too little loses the sale, too much goes in the bin. Finding that balance is the part of every job I have enjoyed most.</p></details>
+<details><summary>🎒 What will I bring with me?</summary><p>🔮 Daily forecasting, ✂️ corrected orders, 🔍 stock checks that start with the data, 🚚 early calls on supply risk, 📊 clear weekly reports and 🧑‍🏫 patient coaching. I have also stood on the shop floor, so I know what a late or wrong delivery does to a store team.</p></details>
+<details><summary>🎓 What are my qualifications?</summary><p>MBA in Operations Management (2:1) from Aston University, and a B.Tech in Mechanical Engineering from C. U. Shah University.</p></details>
+<details><summary>🗣️ Which languages do I speak?</summary><p>English, Hindi and Gujarati.</p></details>
+<details><summary>✈️ When can I start?</summary><p>Immediately. I am relocating to Dubai full-time, and I am happy to work around store and delivery hours.</p></details></div></div></section>
+</main>
+<footer data-pin="👋 Thank you"><div class="w"><h2>🛒 Let me help keep the M&amp;S Food shelves full.</h2><div class="contact"><a href="mailto:urvish.mb@gmail.com">✉️ urvish.mb@gmail.com</a><a href="tel:+919998828555">📞 +91 99988 28555</a><a href="https://www.linkedin.com/in/urvishkumar-badreshiya" target="_blank" rel="noopener">🔗 LinkedIn profile</a></div>
+<p class="src">Personal page. Not affiliated with or endorsed by any employer named here. Foodhall facts: <a href="https://www.alfuttaim.com/en/articles/uaes-first-destination-ms-foodhall-is-now-open-dubai-festival-city-mall/" target="_blank" rel="noopener">Al-Futtaim’s opening article</a>, read in December 2026. The order desk uses sample data.</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,G=window.gsap&&!calm;
+/* shelf */
+const items=all('.shelf button');let sold=0;
+const refill=()=>{const g=items.filter(b=>b.classList.contains('gone'));g.forEach(b=>b.classList.remove('gone'));if(G)gsap.from(g,{y:-50,rotation:12,duration:.6,stagger:.07,ease:'bounce.out',clearProps:'transform'});$('say').textContent='🚚 Refilled before it ran out'};
+items.forEach(b=>b.onclick=()=>{b.classList.add('gone');sold++;$('sold').textContent=sold+' sold';const n=items.filter(x=>x.classList.contains('gone')).length;if(n>=5){$('say').textContent='📞 Order placed';setTimeout(refill,calm?0:650)}else $('say').textContent=n>2?'🔮 Shelf getting low':'🛒 Sold one'});
+/* plan toggle */
+const show=a=>{$('pl').classList.toggle('after',a);$('bA').setAttribute('aria-pressed',a);$('bB').setAttribute('aria-pressed',!a)};$('bA').onclick=()=>show(true);$('bB').onclick=()=>show(false);
+/* order desk: b = average a day, life = days on shelf, c = units a case, cov = days until the next delivery, old = share of stock at its date */
+const P=[{n:'salad',b:40,life:2,c:6,cov:1,old:.5},{n:'strawberries',b:60,life:3,c:10,cov:2,old:.4},{n:'sandwich',b:50,life:2,c:8,cov:1,old:.5},{n:'croissants',b:24,life:180,c:12,cov:4,old:0},{n:'biscuits',b:18,life:200,c:12,cov:4,old:0}],F=[.8,.82,.88,.98,1.2,1.28,1.04],DN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const sum=(p,d,ev,n)=>{let t=0;for(let i=0;i<n;i++)t+=p.b*F[(d+i)%7]*ev;return t};
+const plan=(p,d,ev,s)=>{const need=sum(p,d,ev,p.cov),good=s-Math.round(s*p.old),short=p.life<10,cap=sum(p,d,ev,Math.min(p.life,14));
+const a=Math.max(0,Math.ceil((p.b*p.cov*1.15-s)/p.c));let m=Math.max(0,Math.ceil((need*(short?1.05:1.15)-good)/p.c));while(m>0&&good+m*p.c>cap)m--;
+const out=q=>{const have=good+q*p.c;return{q,u:q*p.c,miss:Math.max(0,Math.round(need-have)),waste:Math.max(0,Math.round(have-cap))+s-good}};return{need,good,a:out(a),m:out(m)}};
+const draw=()=>{const p=P[$('p').value],d=+$('d').value,ev=+$('o').value,s=+$('s').value,r=plan(p,d,ev,s);$('sv').textContent=s;
+[r.a,r.m].forEach((x,i)=>{$('q'+i).textContent=x.q+(x.q===1?' case':' cases');$('u'+i).textContent=x.u+' units arriving';$('m'+i).textContent=x.miss;$('w'+i).textContent=x.waste;$('bm'+i).style.transform=`scaleX(${Math.min(1,x.miss/r.need)})`;$('bw'+i).style.transform=`scaleX(${Math.min(1,x.waste/r.need)})`});
+const w=[],f=sum(p,d,1,p.cov)/(p.b*p.cov);if(f>1.05)w.push(`${DN[d]} opens a busier stretch than average`);if(f<.95)w.push(`${DN[d]} opens a quieter stretch than average`);if(ev>1)w.push('the occasion lifts demand');if(ev<1)w.push('the quiet spell lowers demand');if(s-r.good)w.push(`${s-r.good} units on hand reach their date first, so I don’t count them as cover`);
+const k=r.m.q-r.a.q,t=k?`I would order ${Math.abs(k)} ${Math.abs(k)===1?'case':'cases'} ${k>0?'more':'fewer'}`:'I would leave the order as it is';
+$('why').textContent=t+(w.length?`: ${w.join(', and ')}.`:'. Nothing here is unusual.')+` I expect about ${Math.round(r.need)} sales before the next delivery.`};
+['p','d','o','s'].forEach(i=>$(i).addEventListener('input',draw));draw();window.__plan=(a,b,c,e)=>plan(P[a],b,c,e);
+/* pin, loop, progress */
+const secs=all('[data-pin]'),steps=all('.loop a'),ids=['forecast','correct','check','protect'];let tk=0;
+const spy=()=>{tk=0;const y=innerHeight*.42;let c=secs[0];for(const s of secs)if(s.getBoundingClientRect().top<=y)c=s;if($('pin').textContent!==c.dataset.pin)$('pin').textContent=c.dataset.pin;const past=$('desk').getBoundingClientRect().top<=y,n=past?4:ids.indexOf(c.id);steps.forEach((a,i)=>{a.classList.toggle('on',i===n);a.classList.toggle('was',i<n)});$('prog').style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`};
+addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(spy)},{passive:true});addEventListener('resize',spy);spy();
+if(G){gsap.registerPlugin(ScrollTrigger);const E='power3.out',at=(t,s='top 86%')=>({trigger:t,start:s,once:true}),kids=(q,o)=>all(q).forEach(g=>gsap.from(g.children,{y:34,duration:.8,stagger:.09,ease:E,clearProps:'transform',scrollTrigger:at(g),...o}));
+gsap.from('.hero h1,.hero .lede,.hero .contact',{y:36,duration:.9,stagger:.09,ease:E,clearProps:'transform'});gsap.from('.shop',{y:60,rotation:2,duration:1,ease:E,clearProps:'transform'});gsap.from(items,{y:-70,rotation:()=>gsap.utils.random(-18,18),duration:.8,stagger:.035,delay:.25,ease:'bounce.out',clearProps:'transform'});
+kids('.tix',{rotation:-1.5});kids('.gapv');kids('.br',{x:-30,y:0});kids('.cards');kids('.pn');kids('.sum');
+all('.sec h2,footer h2').forEach(h=>gsap.from(h,{y:28,duration:.8,ease:E,clearProps:'transform',scrollTrigger:at(h,'top 92%')}));
+all('.days').forEach(g=>gsap.from(g.children,{scaleY:.05,duration:.8,stagger:.06,ease:E,scrollTrigger:at(g)}));
+gsap.fromTo('#pl',{'--k':.02},{'--k':1,duration:1.1,ease:E,scrollTrigger:at('#pl')});
+const v=matchMedia('(max-width:900px)').matches;gsap.from('#road',{[v?'scaleY':'scaleX']:0,ease:'none',scrollTrigger:{trigger:'.tl',start:'top 78%',end:'bottom 55%',scrub:.6}});gsap.from('.tl li>i',{scale:.4,duration:.6,stagger:.14,ease:'back.out(2)',clearProps:'transform',scrollTrigger:at('.tl')});
+gsap.from('#pb i',{scaleX:0,ease:'none',scrollTrigger:{trigger:'#plan',start:'top 55%',end:'bottom 75%',scrub:.6}});
+all('[data-n]').forEach(b=>{const o={v:b.dataset.n*.6};gsap.to(o,{v:+b.dataset.n,duration:1.2,ease:E,scrollTrigger:at(b),onUpdate:()=>b.textContent=Math.round(o.v).toLocaleString('en-GB')})})}
+}
+</script>
+
+</body>
+</html>
